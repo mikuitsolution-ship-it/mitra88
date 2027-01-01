@@ -1,0 +1,1192 @@
+{
+  "v": 5,
+  "products": [
+    {
+      "nama": "Es Kristal",
+      "bahan": [
+        {
+          "nama": "",
+          "qty": "",
+          "satuan": "",
+          "harga": ""
+        }
+      ],
+      "operasional": [
+        {
+          "nama": "",
+          "qty": "",
+          "satuan": "",
+          "harga": ""
+        }
+      ],
+      "investasi": [
+        {
+          "nama": "Mesin Es kapasitas 30 Ton",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "800000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Mesin RO",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "60000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Mesin Crusher",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "7500000",
+          "umur": "5"
+        },
+        {
+          "nama": "Ice bin conveyor",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "15000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Press Sealer",
+          "qty": "2",
+          "satuan": "unit",
+          "harga": "5000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Tandon air",
+          "qty": "3",
+          "satuan": "",
+          "harga": "5000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Trolly",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "5000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Meja stainless produksi",
+          "qty": "2",
+          "satuan": "unit",
+          "harga": "500000",
+          "umur": "5"
+        },
+        {
+          "nama": "Duct Tray dan Besi tray pipa",
+          "qty": "2",
+          "satuan": "lot",
+          "harga": "4000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Panel MDP",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "15000000",
+          "umur": "5"
+        },
+        {
+          "nama": "Listrik 197 Kva",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "225000000",
+          "umur": "20"
+        },
+        {
+          "nama": "Armada",
+          "qty": "2",
+          "satuan": "unit",
+          "harga": "300000000",
+          "umur": "4"
+        },
+        {
+          "nama": "Mesin Pendingin",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "70000000",
+          "umur": "5"
+        },
+        {
+          "nama": "",
+          "qty": "",
+          "satuan": "",
+          "harga": "",
+          "umur": ""
+        },
+        {
+          "nama": "Bangunan Gedung",
+          "qty": "1",
+          "satuan": "unit",
+          "harga": "400000000",
+          "umur": "5"
+        },
+        {
+          "nama": "AC ruang",
+          "qty": "2",
+          "satuan": "unit",
+          "harga": "2000000",
+          "umur": "5"
+        },
+        {
+          "nama": "",
+          "qty": "",
+          "satuan": "",
+          "harga": "",
+          "umur": ""
+        }
+      ],
+      "porsi": "2500",
+      "hargaJual": "700",
+      "targetMargin": "50",
+      "saved": true
+    },
+    {
+      "nama": "Es Serut",
+      "bahan": [
+        {
+          "nama": "Air",
+          "qty": "",
+          "satuan": "liter",
+          "harga": ""
+        }
+      ],
+      "operasional": [
+        {
+          "nama": "Listrik",
+          "qty": "",
+          "satuan": "kWh",
+          "harga": ""
+        },
+        {
+          "nama": "Gaji Pekerja",
+          "qty": "",
+          "satuan": "org",
+          "harga": ""
+        },
+        {
+          "nama": "Transportasi",
+          "qty": "",
+          "satuan": "lot",
+          "harga": ""
+        },
+        {
+          "nama": "Sewa Tempat",
+          "qty": "",
+          "satuan": "bulan",
+          "harga": ""
+        }
+      ],
+      "investasi": [
+        {
+          "nama": "Mesin Pendingin",
+          "qty": "",
+          "satuan": "unit",
+          "harga": "",
+          "umur": ""
+        },
+        {
+          "nama": "Mesin RO",
+          "qty": "",
+          "satuan": "unit",
+          "harga": "",
+          "umur": ""
+        },
+        {
+          "nama": "Mesin Crusher",
+          "qty": "",
+          "satuan": "unit",
+          "harga": "",
+          "umur": ""
+        }
+      ],
+      "porsi": "",
+      "hargaJual": "",
+      "targetMargin": ""
+    }
+  ],
+  "active": 0,
+  "units": [
+    "kg",
+    "gram",
+    "liter",
+    "ml",
+    "pcs",
+    "buah",
+    "bungkus",
+    "org",
+    "lot",
+    "hari",
+    "minggu",
+    "bulan",
+    "tahun",
+    "m³",
+    "kWh",
+    "unit"
+  ],
+  "biayaList": [
+    "Listrik",
+    "Gaji Pekerja",
+    "Transportasi",
+    "Sewa Tempat",
+    "plastik"
+  ],
+  "bahanList": [
+    "Air",
+    "plastik"
+  ],
+  "investasiList": [
+    "Mesin Pendingin",
+    "Mesin RO",
+    "Mesin Crusher",
+    "Mesin Es kapasitas 30 Ton",
+    "Ice bin conveyor",
+    "Press Sealer",
+    "Tandon air",
+    "Trolly",
+    "Meja stainless produksi",
+    "Duct Tray dan Besi tray pipa",
+    "Panel MDP",
+    "Listrik 197 Kva",
+    "Armada",
+    "Bangunan Gedung",
+    "AC ruang"
+  ],
+  "customers": [
+    {
+      "id": "UMUM",
+      "nama": "Umum / Non-Customer",
+      "hp": "",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": ""
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0001",
+      "nama": "Cv.Raja mulia",
+      "hp": "085228834988",
+      "alamat": "jl.Gandulan,kaloran,temanggung",
+      "mapsLink": "https://maps.app.goo.gl/SRD2vEGnKerCTSak7?g_st=aw",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0002",
+      "nama": "Depo Rani",
+      "hp": "081234506336",
+      "alamat": "jl.sumberan utara,Wonosobo",
+      "mapsLink": "https://maps.app.goo.gl/LQhB8sEcdwEUdtFw7?g_st=aw",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "8000"
+        }
+      }
+    },
+    {
+      "id": "CUST-0003",
+      "nama": "Depo Mufti",
+      "hp": "08562570203",
+      "alamat": "Wonosobo barat",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0004",
+      "nama": "Depo Krasak,wonosobo",
+      "hp": "085640494010",
+      "alamat": "Krasak,wonosobo",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "8000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0005",
+      "nama": "Umi Nadiroh",
+      "hp": "081391771222",
+      "alamat": "Batur,banjarnegara",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "7000",
+          "harga10kg": "12000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0006",
+      "nama": "Padang Uni yani",
+      "hp": "085135937277",
+      "alamat": "Kejajar,Wonosobo",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "7000",
+          "harga10kg": "12000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0007",
+      "nama": "agen Imam",
+      "hp": "",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5000",
+          "harga10kg": "6500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0008",
+      "nama": "Dermaga kopi",
+      "hp": "0895422225000",
+      "alamat": "dermaga wisata goa kreo",
+      "mapsLink": "https://maps.app.goo.gl/hiJ9swLRoT9yoMp56?g_st=aw",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "8000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0009",
+      "nama": "Depo Maryanto",
+      "hp": "",
+      "alamat": "kecamatan lama gn.pati",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0010",
+      "nama": "retail likin cepoko",
+      "hp": "",
+      "alamat": "cepoko",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "10000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0011",
+      "nama": "depo Antasari",
+      "hp": "085879381476",
+      "alamat": "Alun2 jatisari",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5000",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0012",
+      "nama": "depo IndiIce",
+      "hp": "",
+      "alamat": "kedungmundu",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "6500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0013",
+      "nama": "depo Sugeng",
+      "hp": "",
+      "alamat": "mrican",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0014",
+      "nama": "langgeng coffee",
+      "hp": "",
+      "alamat": "smg  tengah",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "10000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0015",
+      "nama": "depo Jamjuri",
+      "hp": "",
+      "alamat": "KIK",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "6500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0016",
+      "nama": "depo cepoko",
+      "hp": "",
+      "alamat": "cepoko",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0017",
+      "nama": "WM Putri",
+      "hp": "",
+      "alamat": "cepoko",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "10000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0018",
+      "nama": "depo Krisman",
+      "hp": "",
+      "alamat": "kedungpane",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "6500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0019",
+      "nama": "bakso ragil",
+      "hp": "",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "10000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0020",
+      "nama": "retail dua putri",
+      "hp": "",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "10000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0021",
+      "nama": "depo agung",
+      "hp": "",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0022",
+      "nama": "pemancingan sekopek",
+      "hp": "082137935542",
+      "alamat": "polaman,mijen",
+      "mapsLink": "W83R+P9Q, Jalan HR Hadiyanto Gunungpati, Polaman, Kec. Mijen, Kota Semarang, Jawa Tengah 50221",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "9000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0023",
+      "nama": "depo baidil",
+      "hp": "083840815090",
+      "alamat": "gerbang KIK",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0024",
+      "nama": "depo pesona",
+      "hp": "085647284748",
+      "alamat": "samping kecamatan ngaliyan",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5000",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0025",
+      "nama": "sam berkat",
+      "hp": "085878359799",
+      "alamat": "sales berkat ice",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5000",
+          "harga10kg": "6500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0026",
+      "nama": "depo iceboy",
+      "hp": "082224385757",
+      "alamat": "limbangan",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5000",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0027",
+      "nama": "depo bangsa",
+      "hp": "081370688999",
+      "alamat": "pasar weleri",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5500",
+          "harga10kg": "8000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0029",
+      "nama": "depo andara",
+      "hp": "0882017082499",
+      "alamat": "perum andara residence,limbangan",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5000",
+          "harga10kg": "8000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "8500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0030",
+      "nama": "depo zam zam",
+      "hp": "0895402072248",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "5000",
+          "harga10kg": "7500"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "8500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0031",
+      "nama": "depo eko",
+      "hp": "089521403198",
+      "alamat": "gunungpati",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": ""
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0032",
+      "nama": "depo sigit",
+      "hp": "085707524355",
+      "alamat": "mranggen",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": ""
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0033",
+      "nama": "depo p.Kris",
+      "hp": "",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "4500",
+          "harga10kg": "6000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0034",
+      "nama": "depo katon",
+      "hp": "",
+      "alamat": "lapangan genuk/martani",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "4500",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0035",
+      "nama": "depo Andik",
+      "hp": "",
+      "alamat": "wonolopo mijen",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "4500",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0036",
+      "nama": "depo poniran",
+      "hp": "",
+      "alamat": "mangkang",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "4500",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0037",
+      "nama": "depo p Din",
+      "hp": "",
+      "alamat": "karanganyar,kiw",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "4500",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0038",
+      "nama": "depo faizal",
+      "hp": "",
+      "alamat": "plampisan",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "4500",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0039",
+      "nama": "depo p dwi",
+      "hp": "",
+      "alamat": "",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "4500",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": "7500"
+        }
+      }
+    },
+    {
+      "id": "CUST-0040",
+      "nama": "depo jatisari",
+      "hp": "",
+      "alamat": "alun2 jatisari",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "7000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    },
+    {
+      "id": "CUST-0041",
+      "nama": "borneo stable",
+      "hp": "",
+      "alamat": "pasigitan",
+      "mapsLink": "",
+      "prices": {
+        "Es Kristal": {
+          "harga5kg": "",
+          "harga10kg": "9000"
+        },
+        "Es Serut": {
+          "harga5kg": "",
+          "harga10kg": ""
+        }
+      }
+    }
+  ],
+  "nextCustomerSeq": 42,
+  "sales": [
+    {
+      "id": "S1797865165189620",
+      "tanggal": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0041",
+      "customerNama": "borneo stable",
+      "qty": 10,
+      "harga": 9000,
+      "total": 90000
+    },
+    {
+      "id": "S1797865166293237",
+      "tanggal": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0038",
+      "customerNama": "depo faizal",
+      "qty": 136,
+      "harga": 7000,
+      "total": 952000
+    },
+    {
+      "id": "S1797865168492633",
+      "tanggal": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0040",
+      "customerNama": "depo jatisari",
+      "qty": 35,
+      "harga": 7000,
+      "total": 245000
+    },
+    {
+      "id": "S1797865170892584",
+      "tanggal": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0034",
+      "customerNama": "depo katon",
+      "qty": 30,
+      "harga": 7000,
+      "total": 210000
+    },
+    {
+      "id": "S1797865172796889",
+      "tanggal": "2026-12-19",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0022",
+      "customerNama": "pemancingan sekopek",
+      "qty": 40,
+      "harga": 9000,
+      "total": 360000
+    },
+    {
+      "id": "S1797867085294537",
+      "tanggal": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0038",
+      "customerNama": "depo faizal",
+      "qty": 20,
+      "harga": 7000,
+      "total": 140000
+    },
+    {
+      "id": "S1797867089157972",
+      "tanggal": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0026",
+      "customerNama": "depo iceboy",
+      "qty": 65,
+      "harga": 7000,
+      "total": 455000
+    },
+    {
+      "id": "S1797867090517423",
+      "tanggal": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0034",
+      "customerNama": "depo katon",
+      "qty": 30,
+      "harga": 7000,
+      "total": 210000
+    },
+    {
+      "id": "S1797867091678883",
+      "tanggal": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0039",
+      "customerNama": "depo p dwi",
+      "qty": 50,
+      "harga": 7000,
+      "total": 350000
+    },
+    {
+      "id": "S1797867092797722",
+      "tanggal": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0033",
+      "customerNama": "depo p.Kris",
+      "qty": 44,
+      "harga": 6000,
+      "total": 264000
+    },
+    {
+      "id": "S1797867093846926",
+      "tanggal": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0036",
+      "customerNama": "depo poniran",
+      "qty": 12,
+      "harga": 7000,
+      "total": 84000
+    },
+    {
+      "id": "S1797867095142833",
+      "tanggal": "2026-12-20",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0030",
+      "customerNama": "depo zam zam",
+      "qty": 70,
+      "harga": 7500,
+      "total": 525000
+    },
+    {
+      "id": "S1797867515045146",
+      "tanggal": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0035",
+      "customerNama": "depo Andik",
+      "qty": 45,
+      "harga": 7000,
+      "total": 315000
+    },
+    {
+      "id": "S1797867516053163",
+      "tanggal": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0040",
+      "customerNama": "depo jatisari",
+      "qty": 20,
+      "harga": 7000,
+      "total": 140000
+    },
+    {
+      "id": "S1797867517012262",
+      "tanggal": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0034",
+      "customerNama": "depo katon",
+      "qty": 40,
+      "harga": 7000,
+      "total": 280000
+    },
+    {
+      "id": "S1797867517940301",
+      "tanggal": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0037",
+      "customerNama": "depo p Din",
+      "qty": 30,
+      "harga": 7000,
+      "total": 210000
+    },
+    {
+      "id": "S1797867518932635",
+      "tanggal": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0033",
+      "customerNama": "depo p.Kris",
+      "qty": 80,
+      "harga": 6000,
+      "total": 480000
+    },
+    {
+      "id": "S179786752001277",
+      "tanggal": "2026-12-21",
+      "verifiedAt": "2026-12-21",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "customerId": "CUST-0036",
+      "customerNama": "depo poniran",
+      "qty": 20,
+      "harga": 7000,
+      "total": 140000
+    }
+  ],
+  "orders": [
+    {
+      "id": "O17979356152653630-10",
+      "tanggal": "2026-12-22",
+      "customerId": "CUST-0007",
+      "customerNama": "agen Imam",
+      "menuNama": "Es Kristal",
+      "pack": "10",
+      "qty": 495,
+      "harga": 6500,
+      "catatan": "",
+      "status": "pending",
+      "converted": false
+    }
+  ]
+}
